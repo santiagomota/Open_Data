@@ -180,6 +180,7 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [Google Patents Public Data](https://console.cloud.google.com/marketplace/product/google_patents_public_datasets/google-patents-public-data)
 - [Google Public Data](https://www.google.com/publicdata/directory)
 - [Google-Microsoft-OSM Open Buildings - combined by VIDA](https://beta.source.coop/repositories/vida/google-microsoft-osm-open-buildings/description/)
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Directorio médico abierto en 15 idiomas (CC-BY-4.0, DOI Zenodo 10.5281/zenodo.25181432), 5 skills SKILL.md, calculadoras clínicas WHO Asia-Pacific y endpoint MCP remoto de solo lectura sin autenticación.
 - [Helsinki Open Data](http://www.hri.fi/en/)
 - [Hugging Face Datasets](https://huggingface.co/datasets)
 - [HydroRIVERS](https://www.hydrosheds.org/products/hydrorivers)
