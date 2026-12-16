@@ -42,7 +42,7 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [AI for Copernicus - a data repository by CALLISTO](https://github.com/Agri-Hub/Callisto-Dataset-Collection)
 - [AI4SmallFarms: A Data Set for Crop Field Delineation in Southeast Asian Smallholder Farms](https://phys-techsciences.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xy6-ngg6)
 - [AID: A Benchmark Dataset for Performance Evaluation of Aerial Scene Classification](https://captain-whu.github.io/AID/)
-- [Alaska Satellite Facility](https://asf.alaska.edu/getstarted/)
+- [Alaska Satellite Facility](https://www.earthdata.nasa.gov/centers/asf-daac/data-access-tools)
 - [Amazon product data 2014](http://jmcauley.ucsd.edu/data/amazon/)
 - [Amazon product data 2018](https://nijianmo.github.io/amazon/index.html)
 - [Análisis de 1.100 millones de trayectos de taxis y uber en NYC](https://github.com/toddwschneider/nyc-taxi-data)
@@ -52,7 +52,7 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [Argo Floats](https://argo.ucsd.edu/) - Global ocean observations of temperature, salinity, and pressure.
 - [APIs TomTom](https://developer.tomtom.com/api-explorer-index/documentation/product-information/introduction)
 - [Armed Conflict Location & Event Data Project (ACLED)](https://acleddata.com/)
-- [ASTER Global DEM (GDEM)](https://lpdaac.usgs.gov/products/astgtmv003/) - ASTER Global Digital Elevation Model 1 arc second
+- [ASTER Global DEM (GDEM)](https://www.earthdata.nasa.gov/data/catalog/lpcloud-astgtm-003) - ASTER Global Digital Elevation Model 1 arc second
 - [ArcticDEM](https://www.pgc.umn.edu/data/arcticdem/) - High-resolution DEM for the Arctic region
 - [Awesome Geospatial](https://github.com/sacridini/Awesome-Geospatial)
 - [Awesome Public Datasets 1](https://github.com/dipanjanS/awesome-public-datasets)
@@ -64,13 +64,14 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [AWS Open Data Geo](https://github.com/opengeos/aws-open-data-geo)
 - [AWS Open Data](https://github.com/opengeos/aws-open-data)
 - [Ayuntamiento de Madrid. Censo de locales, sus actividades y terrazas de hostelería y restauración](https://datos.gob.es/es/catalogo/l01280796-censo-de-locales-sus-actividades-y-terrazas-de-hosteleria-y-restauracion)
+- [La vivienda en Barcelona, en datos (bcndades)](https://bcndades.cat/vivienda-en-barcelona/)
 - [Berkeley Earth](https://berkeleyearth.org/data/) - Global land temperature and air pollution datasets.
 - [Blog. 100 recursos sobre Big Data y Data Science](https://www.todobi.com/mas-de-100-recursos-sobre-big-data-y/)
 - [British Ordnance Survey Data Hub](https://osdatahub.os.uk/)
 - [BUILDING OUTLINE EXTRACTION OF ENSCHEDE, THE NETHERLANDS USING AERIAL IMAGES AND DIGITAL SURFACE MODELS](https://easy.dans.knaw.nl/ui/datasets/id/easy-dataset:257588)
 - [CaixaBank Research](https://www.caixabankresearch.com/es)
 - [CGIAR-CSI SRTM](https://csidotinfo.wordpress.com/data/srtm-90m-digital-elevation-database-v4-1/) - SRTM 90m Digital Elevation Database v4.1
-- [Canada Open Government Portal](https://open.canada.ca/data/en/dataset?q=education)
+- [Canada Open Government Portal](https://search.open.canada.ca/opendata/)
 - [Catálogo de datos abiertos de la Comunidad de Madrid](https://datos.comunidad.madrid/catalogos/#/search?page=0&limit=20&order=date)
 - [CEMS-Flood flood inundation maps](https://confluence.ecmwf.int/display/CEMS/CEMS-Flood+flood+inundation+maps)
 - [CEMS Early Warning Data Store](https://ewds.climate.copernicus.eu/)
@@ -79,7 +80,7 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [CHIRPS: Rainfall Estimates from Rain Gauge and Satellite Observations](https://www.chc.ucsb.edu/data/chirps) - High-resolution precipitation data.
 - [CIS. Centro de Investigaciones Sociológicas](https://www.cis.es/inicio)
 - [Climate Data Online](https://www.ncdc.noaa.gov/cdo-web/)
-- [Climate Change Knowledge Porta](https://climateknowledgeportal.worldbank.org/) - Country-specific climate risks, data, and projections.
+- [Climate Change Knowledge Portal](https://climateknowledgeportal.worldbank.org/) - Country-specific climate risks, data, and projections.
 - [Climate TRACE](https://climatetrace.org/data)
 - [Cómo los datos abiertos pueden ayudar en la crisis de los refugiados](https://datos.gob.es/es/blog/como-los-datos-abiertos-pueden-ayudar-en-la-crisis-de-los-refugiados?utm_source=newsletter&utm_medium=email&utm_campaign=Datos-en-tiempo-real-open-access-y-mucho-ms-en-datosgobes)
 - [Contratos Registrados por municipios (SEPE)](https://datos.gob.es/es/catalogo/ea0041513-contratos-registrados-por-municipio)
@@ -109,6 +110,7 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [Datos Abiertos del Consorcio Regional de Transportes de Madrid](https://datos.crtm.es/)
 - [Datos abiertos del gobierno de España](http://datos.gob.es/)
 - [Datos abiertos Junta de Andalucía](http://www.juntadeandalucia.es/datosabiertos/portal.html)
+- [DatosClaros](https://www.datosclaros.es/)
 - [Datos de la Eurocopa 2024](https://github.com/Jelagmil/Euro2024_data)
 - [Datos de todos los vuelos en USA entre 1987 y 2008 (datos originales)](http://stat-computing.org/dataexpo/2009/the-data.html)
 - [Datos de todos los vuelos en USA entre 1987 y 2008 (otra fuente y ejemplos de uso en H2O). 120G](https://github.com/h2oai/h2o-2/wiki/Hacking-Airline-DataSet-with-H2O)
@@ -141,10 +143,11 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [FAO Map Catalog](https://data.apps.fao.org/catalog/)
 - [FAO's Global Information System on Water and Agriculture](https://www.fao.org/aquastat/en/geospatial-information/wapor)
 - [FBREF - Estadísticas e Historia del Fútbol](https://fbref.com/es/)
+- [Football Charts - Datos abiertos de fútbol, probabilidades Dixon-Coles y simulaciones (93 ligas, CC-BY-4.0)](https://www.football-charts.com/data)
 - [Fields of The World (FTW)](https://beta.source.coop/repositories/kerner-lab/fields-of-the-world/description/)
 - [Fivethirtyeight](https://data.fivethirtyeight.com/)
 - [FLUXNET](https://fluxnet.org/) - Data from flux towers for carbon, water, and energy exchange monitoring.
-- [Fondo Monetario Internacional](http://www.imf.org/en/data)
+- [Fondo Monetario Internacional](https://data.imf.org/en)
 - [Free GIS Data](http://freegisdata.rtwilson.com/)
 - [Freshwater Ecoregions of the World](https://www.worldwildlife.org/our-work/science/freshwater-ecoregions-of-the-world/)
 - [Fuentes de datos espaciales (Diva-GIS)](https://diva-gis.org/)
@@ -194,7 +197,6 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [Kaggle datasets](https://www.kaggle.com/datasets)
 - [Kaggle Weekly Kernels Award Winner Announcements](https://www.kaggle.com/general/37924#post354114)
 - [Land Information New Zealand (LINZ) Data Service](https://data.linz.govt.nz/)
-- [La vivienda en Barcelona, en datos (bcndades)](https://bcndades.cat/vivienda-en-barcelona/)
 - [Legacy Aircraft Noise and Performance (ANP) data](https://www.easa.europa.eu/en/domains/environment/policy-support-and-research/aircraft-noise-and-performance-anp-data/anp-legacy-data)
 - [LinkedIn - Data for Impact](https://economicgraph.linkedin.com/data-for-impact)
 - [Logibook](https://logibook.dataint.net/es/paises/espana) - Datos de referencia de comercio y logística por país: 250 países, 98 conjuntos de datos con licencia abierta (NGA World Port Index, OurAirports, UN/LOCODE, listas SMDG, UNCTAD, Banco Mundial LPI, CEPII BACI). Para España: 49 puertos, 60 aeropuertos, 1.218 ubicaciones y 23 zonas de comercio.
@@ -283,7 +285,7 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [SkySat missions](https://earth.esa.int/eogateway/missions/skysat)
 - [Social Science Data Lab](https://github.com/SocialScienceDataLab/)
 - Socioeconomic Data and Applications Center (SEDAC)[Link1](https://sedac.ciesin.columbia.edu/data/collection/gpw-v4/sets/browse) y [Link2](https://earthdata.nasa.gov/centers/sedac-daac)
-- [Soil Map of the World FAO/UNESCO](https://www.fao.org/soils-portal/data-hub/soil-maps-and-databases/faounesco-soil-map-of-the-world/en/)
+- [Soil Map of the World FAO/UNESCO](https://www.fao.org/land-water/land/land-governance-and-planning/land-resources-planning-toolbox/detail/fao-digital-soil-map-of-the-world-(dsmw)/en)
 - [Some datasets for teaching data science](https://simplystatistics.org/posts/2018-01-22-the-dslabs-package-provides-datasets-for-teaching-data-science/)
 - [Source Cooperative Featured Repositories](https://beta.source.coop/)
 - [Spatial H3 Hub](https://spatial-h3-hub.foursquare.com/)
@@ -423,7 +425,6 @@ Recursos revisados a partir de la [recopilación de Arquivo Curioso](https://x.c
 - [An Introduction to Statistical Learning - Web R & Python](https://www.statlearning.com/)
 - [Awesome Data Science](https://github.com/academic/awesome-datascience)
 - [Awesome R](https://github.com/qinwf/awesome-R)
-- [BCN Dades](https://bcndades.cat/) — Datos abiertos de Barcelona explicados barrio a barrio (en catalán): población, renta, vivienda, pisos turísticos, arbolado y presupuesto, con la fuente de Open Data BCN enlazada.
 - [BigEarthNet A Large-Scale Sentinel Benchmark Archive](https://bigearth.net/)
 - [Bivariate Choropleth Maps: A How-to Guide](https://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map/)
 - [blogdown: Creating Websites with R Markdown](https://bookdown.org/yihui/blogdown/)
@@ -445,7 +446,6 @@ Recursos revisados a partir de la [recopilación de Arquivo Curioso](https://x.c
 - [Data Scientist Roadmap](https://github.com/MrMimic/data-scientist-roadmap)
 - [Data Viz Catalogue](https://graphica.app/catalogue)
 - [Dataviz Project](https://datavizproject.com/)
-- [DatosClaros](https://www.datosclaros.es/) — Datos públicos de España explicados con claridad: encuestas y programas electorales, ley D'Hondt, economía, empleo y vivienda, con la fuente oficial (INE, CIS, Ministerio del Interior, BOE) enlazada en cada cifra.
 - [Dealing with Regular Expressions](http://uc-r.github.io/regex)
 - [Ejemplos de Shiny](http://zevross.com/blog/2016/04/19/r-powered-web-applications-with-shiny-a-tutorial-and-cheat-sheet-with-40-example-apps/)
 - [Estadística con R](https://www.cienciadedatos.net/estadistica-con-r.html)
@@ -471,7 +471,7 @@ Recursos revisados a partir de la [recopilación de Arquivo Curioso](https://x.c
 - [Information is Beautiful Awards](https://www.informationisbeautifulawards.com/)
 - [Information is beautiful](https://informationisbeautiful.net/)
 - [Information is Beautiful](informationisbeautiful.net/data)
-- [Interactive 4D LiDAR Segmentation](https://ilya-fradlin.github.io/Interactive4D/)
+- [Interactive 4D LiDAR Segmentation](https://github.com/ifradlin/Interactive4D)
 - [Investigative Journalism with Satellite Images](https://bourgoing.com/en/linvestigation-par-satellite/)
 - [Kaggle Winning Solutions](http://kagglesolutions.com/)
 - [Microsoft Presidio - Data Protection and De-identification SDK](https://microsoft.github.io/presidio/)
@@ -518,7 +518,7 @@ Recursos revisados a partir de la [recopilación de Arquivo Curioso](https://x.c
 - [Writing an R package from scratch](https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
 - [Global Fishing Watch](https://globalfishingwatch.org/). AI and satellite imagery to reveal the expanding footprint of human activity at sea. [Post](https://globalfishingwatch.org/press-release/new-research-harnesses-ai-and-satellite-imagery-to-reveal-the-expanding-footprint-of-human-activity-at-sea/?utm_source=GFW+subscribers&utm_campaign=9363c93195-EMAIL_CAMPAIGN_JAN_2024_CURRENT_ENGLISH&utm_medium=email&utm_term=0_-9363c93195-%5BLIST_EMAIL_ID%5D). [Github](https://github.com/GlobalFishingWatch/paper-industrial-activity/tree/main). [Train data](https://figshare.com/articles/journal_contribution/Satellite_mapping_reveals_extensive_industrial_activity_at_sea_-_training_data/24309469). [Analysis data](https://figshare.com/articles/journal_contribution/Satellite_mapping_reveals_extensive_industrial_activity_at_sea_-_analysis_data/24309475) and [Vessel detection from Sentinel-1 SAR](https://globalfishingwatch.org/data-download/datasets/public-sar-vessel-detections:v20231026)
 - Legalidad Web sraping: [Is Web Scraping Legal? : The Definitive Guide (2024 update)](https://prowebscraper.com/blog/is-web-scraping-legal/)
-- Pautas para dar formato al código programando en R: [Google](https://google.github.io/styleguide/Rguide.xml), [Hadley Wickham (RStudio)](http://adv-r.had.co.nz/Style.html) y [Coding Club](https://ourcodingclub.github.io/2017/04/25/etiquette.html#syntax)
+- Pautas para dar formato al código programando en R: [Google](https://google.github.io/styleguide/Rguide.html), [Hadley Wickham (RStudio)](http://adv-r.had.co.nz/Style.html) y [Coding Club](https://ourcodingclub.github.io/2017/04/25/etiquette.html#syntax)
 - Sistemas de Coordenadas. [Aqui](https://rspatial.org/spatial/rst/6-crs.html) y [aqui](https://www.nceas.ucsb.edu/~frazier/RSpatialGuides/OverviewCoordinateReferenceSystems.pdf)
 - Statistical Learning de Stanford with R [Curso](https://online.stanford.edu/courses/sohs-ystatslearning-statistical-learning-r), [Libro](https://hastie.su.domains/ElemStatLearn/), [Código](https://github.com/khanhnamle1994/statistical-learning) y [Transparencias](https://github.com/khanhnamle1994/statistical-learning/tree/master/Lecture-Slides)
 
@@ -569,7 +569,6 @@ Recursos revisados a partir de la [recopilación de Arquivo Curioso](https://x.c
 - [Forecasting: Principles and Practice, the Pythonic Way](https://otexts.com/fpppy/)
 - [Forecasting and Analytics with the Augmented Dynamic Adaptive Model (ADAM)](https://openforecast.org/adam/)
 - [Feature Engineering A-Z](https://feaz-book.com/)
-- [Football Charts Open Data](https://www.football-charts.com/data)
 - [Geospatial Data Carpentry for Urbanism](https://carpentries-incubator.github.io/r-geospatial-urban/)
 - [Geospatial Health Data: Modeling and Visualization with R-INLA and Shiny](http://www.paulamoraga.com/book-geospatial/)
 - [Handbook of Graphs and Networks in People Analytics With Examples in R and Python](https://ona-book.org/)
@@ -612,7 +611,6 @@ Recursos revisados a partir de la [recopilación de Arquivo Curioso](https://x.c
 - [R Notes for Professionals](https://books.goalkicker.com/RBook/)
 - [R Packages](https://r-pkgs.org/)
 - [R para principiantes](https://cran.r-project.org/doc/contrib/rdebuts_es.pdf)
-- [R para profesionales de los datos: una introducción](https://datanalytics.com/libro_r/)
 - [R Programming for Data Science. Roger D. Peng.](https://leanpub.com/rprogramming)
 - [R Programming for Data Science](https://www.cs.upc.edu/~robert/teaching/estadistica/rprogramming.pdf)
 - [R4JournalismBook](https://smach.github.io/R4JournalismBook/)
@@ -635,11 +633,10 @@ Recursos revisados a partir de la [recopilación de Arquivo Curioso](https://x.c
 - [The Epidemiologist R Handbook](https://epirhandbook.com/en/)
 - [The R Book](https://www.cs.upc.edu/~robert/teaching/estadistica/TheRBook.pdf)
 - [The Rust Programming Language](https://doc.rust-lang.org/book/title-page.html)
-- [The Shiny AWS Book](https://business-science.github.io/shiny-production-with-aws-book/)
 - [Think Bayes 2e](https://github.com/AllenDowney/ThinkBayes2)
 - [Tidy Finance with R](https://tidy-finance.org/)
 - [Tidy Finance](https://www.tidy-finance.org/)
-- [Todos los libros en bookdown](https://bookdown.org/home/archive/)
+- [Todos los libros en bookdown](https://bookdown.org/)
 - [Twitter for Scientists](https://t4scientists.com/)
 - [What They Forgot to Teach You About R](https://whattheyforgot.org/)
 - [YaRrr! The Pirate’s Guide to R](https://bookdown.org/ndphillips/YaRrr/)
