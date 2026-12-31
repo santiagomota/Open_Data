@@ -119,6 +119,7 @@ Y se aloja en las webs [Github](https://santiagomota.github.io/Open_Data/) y [Ne
 - [Demandantes de Empleo por municipios (SEPE)](https://datos.gob.es/es/catalogo/ea0041513-demandantes-de-empleo-por-municipio)
 - [DH Network](http://opendhn.dhnetwork.opendata.arcgis.com/)
 - [Digital Earth Africa (DE Africa) Map](https://www.digitalearthafrica.org/platform-resources/platform)
+- [Diplomatica Factbook](https://diplomatica.io/es/) - Datos de 261 países, territorios y océanos, sucesor gratuito del CIA World Factbook, cerrado en febrero de 2026. Cada dato con su fuente y año. API, descargas y versión en español.
 - [Dirección General de Tráfico (DGT)](https://sedeapl.dgt.gob.es/WEB_IEST_CONSULTA/inicio.faces)
 - [Dynamic World V1 Land Use](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1) 
 - [EarthEnv-DEM90 digital elevation model](https://www.earthenv.org/DEM) - Global DEM created from multiple datasets
